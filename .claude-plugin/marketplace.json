@@ -1,0 +1,19 @@
+{
+  "name": "marcel-marketplace",
+  "description": "Marcel's personal plugin marketplace. Entries point to the upstream repos, so updates come straight from the original authors.",
+  "owner": {
+    "name": "Marcel Reschke",
+    "email": "hello@marcelreschke.com"
+  },
+  "plugins": [
+    {
+      "name": "interfaces",
+      "source": {
+        "source": "github",
+        "repo": "jakubkrehel/skills"
+      },
+      "description": "Jakub Krehel's skills for building great product interfaces: typography, colors, layout, accessibility, UI polish, motion and writing.",
+      "homepage": "https://github.com/jakubkrehel/skills"
+    }
+  ]
+}
