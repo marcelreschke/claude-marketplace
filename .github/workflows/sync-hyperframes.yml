@@ -1,0 +1,30 @@
+name: Sync HyperFrames skills
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch upstream skills only
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/heygen-com/hyperframes /tmp/hf
+          git -C /tmp/hf sparse-checkout set .claude-plugin skills
+          rm -rf plugins/hyperframes/skills
+          mkdir -p plugins/hyperframes/.claude-plugin
+          cp -r /tmp/hf/skills plugins/hyperframes/
+          cp /tmp/hf/.claude-plugin/plugin.json plugins/hyperframes/.claude-plugin/
+          cp /tmp/hf/LICENSE plugins/hyperframes/ 2>/dev/null || true
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add plugins/hyperframes
+          git diff --cached --quiet || (git commit -m "Sync HyperFrames skills from upstream" && git push)
