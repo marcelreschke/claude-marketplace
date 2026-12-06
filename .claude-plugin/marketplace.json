@@ -23,6 +23,15 @@
       },
       "description": "Matt Pocock's agent skills for real engineering: grilling, spec/ticket flows, TDD, code review, domain modelling and more.",
       "homepage": "https://github.com/mattpocock/skills"
+    },
+    {
+      "name": "hyperframes",
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes"
+      },
+      "description": "HeyGen's HyperFrames skills: write HTML, render video. Compositions, animations, captions, media, Figma, slideshows and Remotion ports. No HeyGen connector or account needed.",
+      "homepage": "https://github.com/heygen-com/hyperframes"
     }
   ]
 }
