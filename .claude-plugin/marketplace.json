@@ -26,11 +26,8 @@
     },
     {
       "name": "hyperframes",
-      "source": {
-        "source": "github",
-        "repo": "heygen-com/hyperframes"
-      },
-      "description": "HeyGen's HyperFrames skills: write HTML, render video. Compositions, animations, captions, media, Figma, slideshows and Remotion ports. No HeyGen connector or account needed.",
+      "source": "./plugins/hyperframes",
+      "description": "HeyGen's HyperFrames skills (skills-only copy, synced weekly from heygen-com/hyperframes): write HTML, render video. No HeyGen connector needed.",
       "homepage": "https://github.com/heygen-com/hyperframes"
     }
   ]
