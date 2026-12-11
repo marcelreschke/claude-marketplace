@@ -1,0 +1,11 @@
+{
+  "name": "cook",
+  "description": "Leon Lin's Cook Loop: long autonomous build, render, compare and critique loops for ambitious visual builds (three.js/WebGL worlds, code-rendered films, launch videos, games, UI) that must match reference images.",
+  "author": {
+    "name": "Leon Lin",
+    "url": "https://github.com/Leonxlnx"
+  },
+  "homepage": "https://github.com/Leonxlnx/cook",
+  "repository": "https://github.com/Leonxlnx/cook",
+  "license": "MIT"
+}
