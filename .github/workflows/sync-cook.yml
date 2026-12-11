@@ -1,0 +1,33 @@
+name: Sync Cook skill
+
+on:
+  schedule:
+    - cron: "27 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch upstream skill
+        # Upstream keeps SKILL.md at the repo root and has no plugin.json,
+        # so we wrap it as plugins/cook/skills/cook and keep our own manifest.
+        run: |
+          git clone --depth 1 https://github.com/Leonxlnx/cook /tmp/cook
+          rm -rf plugins/cook/skills/cook
+          mkdir -p plugins/cook/skills/cook
+          cp /tmp/cook/SKILL.md plugins/cook/skills/cook/
+          for d in references scripts templates; do
+            [ -d "/tmp/cook/$d" ] && cp -r "/tmp/cook/$d" plugins/cook/skills/cook/
+          done
+          cp /tmp/cook/LICENSE plugins/cook/ 2>/dev/null || true
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add plugins/cook
+          git diff --cached --quiet || (git commit -m "Sync Cook skill from upstream" && git push)

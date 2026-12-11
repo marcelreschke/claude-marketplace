@@ -29,6 +29,12 @@
       "source": "./plugins/hyperframes",
       "description": "HeyGen's HyperFrames skills (skills-only copy, synced weekly from heygen-com/hyperframes): write HTML, render video. No HeyGen connector needed.",
       "homepage": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "name": "cook",
+      "source": "./plugins/cook",
+      "description": "Leon Lin's Cook Loop skill (copy synced weekly from Leonxlnx/cook): long autonomous build, render, compare and critique loops for visual builds that must match references.",
+      "homepage": "https://github.com/Leonxlnx/cook"
     }
   ]
 }
