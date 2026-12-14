@@ -35,6 +35,17 @@
       "source": "./plugins/cook",
       "description": "Leon Lin's Cook Loop skill (copy synced weekly from Leonxlnx/cook): long autonomous build, render, compare and critique loops for visual builds that must match references.",
       "homepage": "https://github.com/Leonxlnx/cook"
+    },
+    {
+      "name": "shared-rules",
+      "source": {
+        "source": "git-subdir",
+        "url": "marcelreschke/dotfiles",
+        "path": "plugins/shared-rules",
+        "ref": "claude/project-thread-rsw6kr"
+      },
+      "description": "Marcel's Shared rules for every Claude thread. The text lives in the private repo marcelreschke/dotfiles (agents/.codex/AGENTS.md); this entry only points there.",
+      "homepage": "https://github.com/marcelreschke/dotfiles"
     }
   ]
 }
