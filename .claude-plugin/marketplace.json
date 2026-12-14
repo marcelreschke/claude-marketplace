@@ -41,7 +41,8 @@
       "source": {
         "source": "git-subdir",
         "url": "marcelreschke/dotfiles",
-        "path": "plugins/shared-rules"
+        "path": "plugins/shared-rules",
+        "ref": "claude/project-thread-rsw6kr"
       },
       "description": "Marcel's Shared rules for every Claude thread. The text lives in the private repo marcelreschke/dotfiles (agents/.codex/AGENTS.md); this entry only points there.",
       "homepage": "https://github.com/marcelreschke/dotfiles"
