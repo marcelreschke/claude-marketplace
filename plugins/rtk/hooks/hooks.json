@@ -1,0 +1,11 @@
+{
+  "description": "RTK: fetch the pinned binary at session start, rewrite Bash commands to their RTK form.",
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [ { "type": "command", "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/session-start.sh\"", "timeout": 10 } ] }
+    ],
+    "PreToolUse": [
+      { "matcher": "Bash", "hooks": [ { "type": "command", "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/pre-tool-use.sh\"", "timeout": 5 } ] }
+    ]
+  }
+}
