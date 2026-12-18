@@ -1,0 +1,11 @@
+{
+  "name": "rtk",
+  "displayName": "RTK",
+  "version": "0.1.0",
+  "description": "Shortens the output of shell commands before it reaches the model, with RTK (rtk-ai/rtk, Apache-2.0 edition). Fetches a pinned, checksum-checked RTK binary into the plugin's own data folder; does nothing where that is not possible.",
+  "author": {
+    "name": "Marcel Reschke"
+  },
+  "homepage": "https://github.com/rtk-ai/rtk",
+  "license": "Apache-2.0"
+}
