@@ -9,8 +9,8 @@
     {
       "name": "interfaces",
       "source": {
-        "source": "github",
-        "repo": "jakubkrehel/skills"
+        "source": "url",
+        "url": "https://github.com/jakubkrehel/skills.git"
       },
       "description": "Jakub Krehel's skills for building great product interfaces: typography, colors, layout, accessibility, UI polish, motion and writing.",
       "homepage": "https://github.com/jakubkrehel/skills"
@@ -18,8 +18,8 @@
     {
       "name": "mattpocock-skills",
       "source": {
-        "source": "github",
-        "repo": "mattpocock/skills"
+        "source": "url",
+        "url": "https://github.com/mattpocock/skills.git"
       },
       "description": "Matt Pocock's agent skills for real engineering: grilling, spec/ticket flows, TDD, code review, domain modelling and more.",
       "homepage": "https://github.com/mattpocock/skills"
